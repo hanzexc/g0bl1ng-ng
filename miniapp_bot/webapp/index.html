@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Выбор группы</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="content">
+      <h1>Выбери группу</h1>
+      <p class="subtitle">
+        Мы будем присылать уведомления для выбранной группы.
+      </p>
+
+      <!-- Новая плашка "Добавить группу" -->
+      <div id="addGroupCard" class="add-group-card">
+        <div class="add-group-icon">➕</div>
+        <div class="add-group-main">
+          <div class="add-group-title">Добавить группу</div>
+          <div class="add-group-subtitle">
+            Открой Telegram и добавь бота в нужный чат
+          </div>
+        </div>
+      </div>
+
+      <div id="groupsList" class="groups-list">
+        <!-- Карточки групп рендерятся из script.js -->
+      </div>
+
+      <p id="status" class="status"></p>
+    </div>
+
+    <nav class="bottom-nav">
+      <button class="nav-button nav-button--active">
+        <span class="nav-icon">👥</span>
+        <span class="nav-label">Группы</span>
+      </button>
+      <button class="nav-button nav-button--disabled">
+        <span class="nav-icon">⚙️</span>
+        <span class="nav-label">Настройки</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
